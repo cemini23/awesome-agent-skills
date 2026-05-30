@@ -1775,6 +1775,11 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 ## Contributor ♥️ Thanks
 ![Contributors](https://contrib.rocks/image?repo=voltagent/awesome-agent-skills&max=500&columns=20&anon=1)
 
+## Related
+
+- Methodology newsletter: [Outlier Weekly](https://outlierweekly.substack.com)
+- Cemini projects: [cemini-claude-code-CCC](https://github.com/cemini23/cemini-claude-code-CCC) · [vet](https://github.com/cemini23/vet) · [wikilint](https://github.com/cemini23/wikilint) · [all public repos →](https://github.com/orgs/cemini23/repositories?q=visibility%3Apublic)
+
 ## License
 
 MIT License - see [LICENSE](LICENSE)
